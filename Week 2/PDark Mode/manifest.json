@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+
+  "name": "Persistent Dark Mode",
+
+  "version": "1.0",
+
+  "action": {
+    "default_popup": "popup.html"
+  },
+
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ]
+}

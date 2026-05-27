@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Page Color Changer",
+  "version": "1.0",
+  "description": "Changes webpage color",
+  
+  "action": {
+    "default_popup": "popup.html"
+  },
+
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ]
+}

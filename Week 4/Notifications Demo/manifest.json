@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+
+  "name": "Notification Demo",
+
+  "version": "1.0",
+
+  "permissions": [
+    "notifications"
+  ],
+
+  "action": {
+    "default_popup": "popup.html"
+  },
+
+  "background": {
+    "service_worker": "background.js"
+  }
+}
